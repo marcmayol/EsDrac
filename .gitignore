@@ -1,0 +1,19 @@
+# Model weights & large artifacts (published on Hugging Face, not versioned here)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+esdrac-7b-*/
+*_ckpt/
+hf-cache/
+llamacpp/
+llamacpp-bin/
+
+# Envs
+venv/
+ggufenv/
+.venv/
+__pycache__/
+
+# Logs
+*.log

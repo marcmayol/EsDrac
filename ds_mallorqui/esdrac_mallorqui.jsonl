@@ -1,0 +1,223 @@
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hoy voy a trabajar todo el día'."}, {"role": "assistant", "content": "Avui vaig a fer feina tot es dia."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mi abuelo tiene un perro muy grande'."}, {"role": "assistant", "content": "Es meu padrí té un ca ben gros."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'La niña juega con el gato en el patio'."}, {"role": "assistant", "content": "Sa nina juga amb so moix n'es pati."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'No tengo dinero para comprar pan'."}, {"role": "assistant", "content": "No tenc doblers per comprar pa."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta tarde iremos a la playa'."}, {"role": "assistant", "content": "Aquest horabaixa anirem a sa platja."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: '¿Dónde están las llaves del coche?'"}, {"role": "assistant", "content": "On són ses claus des cotxe?"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El chico está muy cansado hoy'."}, {"role": "assistant", "content": "S'al·lot està ben cansat avui."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mi abuela hace una ensaïmada buenísima'."}, {"role": "assistant", "content": "Sa meva padrina fa una ensaïmada boníssima."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Nosotros vamos al pueblo esta mañana'."}, {"role": "assistant", "content": "Noltros anam n'es poble aquest dematí."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Coge la escoba y barre la cocina'."}, {"role": "assistant", "content": "Agafa sa granera i agrana sa cuina."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hace mucho calor, vamos a beber agua'."}, {"role": "assistant", "content": "Fa molta calor, anem a beure aigua."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El perro corre por la calle'."}, {"role": "assistant", "content": "Es ca corr p'es carrer."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Quiero comer algo, tengo hambre'."}, {"role": "assistant", "content": "Vull menjar qualque cosa, tenc talent."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Los niños están jugando en la plaza'."}, {"role": "assistant", "content": "Ets al·lots estan jugant a sa plaça."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Voy a casa de mi abuela'."}, {"role": "assistant", "content": "Vaig a ca sa meva padrina."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta noche no quiero salir'."}, {"role": "assistant", "content": "Aquesta nit no vull sortir."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: '¿Puedes darme la llave?'"}, {"role": "assistant", "content": "Me pots donar sa clau?"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El gato duerme debajo de la mesa'."}, {"role": "assistant", "content": "Es moix dorm davall sa taula."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mañana por la mañana tengo trabajo'."}, {"role": "assistant", "content": "Demà dematí tenc feina."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta chica es muy trabajadora'."}, {"role": "assistant", "content": "Aquesta al·lota fa molta feina."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Vamos a comer a casa de mis padres'."}, {"role": "assistant", "content": "Anam a dinar a ca es meus pares."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'No sé dónde he dejado las llaves'."}, {"role": "assistant", "content": "No sé on he deixat ses claus."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El niño está enfermo y se queda en casa'."}, {"role": "assistant", "content": "Es nin està malalt i se queda a ca seva."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Dame un poco de pan, por favor'."}, {"role": "assistant", "content": "Dóna'm un poc de pa, per favor."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hace un día muy bueno para ir a la montaña'."}, {"role": "assistant", "content": "Fa un dia ben bo per anar a sa muntanya."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mi hermano trabaja en Palma'."}, {"role": "assistant", "content": "Es meu germà fa feina a Palma."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta tarde llueve mucho'."}, {"role": "assistant", "content": "Aquest horabaixa plou molt."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Tengo que comprar comida para el gato'."}, {"role": "assistant", "content": "He de comprar menjar per n'es moix."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Los abuelos viven en un pueblo pequeño'."}, {"role": "assistant", "content": "Es padrins viuen a un poble petit."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: '¿Quieres venir conmigo al mercado?'"}, {"role": "assistant", "content": "Vols venir amb jo n'es mercat?"}]}
+{"messages": [{"role": "user", "content": "Descriu en mallorquí un dia a sa platja."}, {"role": "assistant", "content": "Un dia a sa platja és des millors de s'estiu. De bon dematí agafam ses tovalloles i anam cap a sa mar. S'aigua està ben fresca i es sol pega fort, per això mos posam davall s'ombrel·la. A migdia menjam un poc i, s'horabaixa, tornam cap a casa ben cansats però contents."}]}
+{"messages": [{"role": "user", "content": "Descriu en mallorquí es teu poble."}, {"role": "assistant", "content": "Es meu poble és petit i tranquil. Té una plaça amb una església enmig, uns quants cafès on sa gent hi fa una xerrada, i carrers estrets plens de cases de pedra. Sa gent és garrida i tothom se coneix. A s'estiu hi ha festes amb dimonis i música fins ben tard."}]}
+{"messages": [{"role": "user", "content": "Conta en mallorquí què has fet avui."}, {"role": "assistant", "content": "Avui m'he aixecat de bon dematí, he berenat un café amb una ensaïmada, i llavors he anat a fer feina. A migdia he dinat a ca meva i s'horabaixa he fet una volta amb so ca. Ara estic ben cansat i me'n vaig a jeure prest."}]}
+{"messages": [{"role": "user", "content": "En mallorquí, convida un amic a berenar."}, {"role": "assistant", "content": "Ei! Idò, què me dius de venir a berenar a ca meva? Tenc ensaïmades i faré un bon café. Vine quan vulguis, que t'esper!"}]}
+{"messages": [{"role": "user", "content": "Respon en mallorquí: un amic et demana com estàs."}, {"role": "assistant", "content": "Idò, vaig fent! Un poc cansat de sa feina, però content. I tu, com anam?"}]}
+{"messages": [{"role": "user", "content": "Escriu un diàleg curt en mallorquí entre dos veïns que se troben pes carrer."}, {"role": "assistant", "content": "—Bon dia, Tomeu! Com anam?\n—Bones, Catalina! Vaig fent, gràcies. I tu?\n—Bé, bé. Quin dia més bo que fa avui, eh?\n—Sí que ho és! Idò, jo vaig a compra. Fins després!\n—Adéu, Tomeu, que vagi bé!"}]}
+{"messages": [{"role": "user", "content": "Escriu un diàleg curt en mallorquí per demanar a un forn."}, {"role": "assistant", "content": "—Bon dia! Me poses dues ensaïmades i un pa, per favor?\n—I ara mateix! Res més?\n—No, res més. Quant és?\n—Són quatre euros amb cinquanta.\n—Tengui. Gràcies!\n—A vós. Bon dia!"}]}
+{"messages": [{"role": "user", "content": "En mallorquí, digues que fa fred i que t'abrigues."}, {"role": "assistant", "content": "Uf, avui fa un fred que pela! M'hauré de posar sa jaqueta grossa abans de sortir."}]}
+{"messages": [{"role": "user", "content": "En mallorquí, demana ajuda a algú per moure una taula."}, {"role": "assistant", "content": "Ei, me pots fer una mà? Vull moure aquesta taula i tot sol no puc."}]}
+{"messages": [{"role": "user", "content": "En mallorquí, explica què faràs es cap de setmana."}, {"role": "assistant", "content": "Aquest cap de setmana no faré res de l'altre món. Es dissabte aniré a sa platja amb sos amics i es diumenge dinaré a ca es meus padrins. Res, un cap de setmana ben tranquil."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Nosotros vamos a la playa'."}, {"role": "assistant", "content": "Noltros anam a sa platja."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Nosotros hacemos la faena juntos'."}, {"role": "assistant", "content": "Noltros feim sa feina plegats."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Nosotros no tenemos dinero'."}, {"role": "assistant", "content": "Noltros no tenim doblers."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Nosotros vivimos en Artà'."}, {"role": "assistant", "content": "Noltros vivim a Artà."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mañana nosotros iremos al mercado'."}, {"role": "assistant", "content": "Demà noltros anirem n'es mercat."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Vosotros sois de Palma'."}, {"role": "assistant", "content": "Voltros sou de Palma."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Tengo un perro y un gato'."}, {"role": "assistant", "content": "Tenc un ca i un moix."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo soy de Artà'."}, {"role": "assistant", "content": "Jo som d'Artà."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hoy hago la faena yo'."}, {"role": "assistant", "content": "Avui faç sa feina jo."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo voy a la playa cada día'."}, {"role": "assistant", "content": "Jo vaig a sa platja cada dia."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo quiero comer una ensaïmada'."}, {"role": "assistant", "content": "Jo vull menjar una ensaïmada."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo no puedo venir hoy'."}, {"role": "assistant", "content": "Jo no puc venir avui."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo estoy muy cansado'."}, {"role": "assistant", "content": "Jo estic ben cansat."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo tengo hambre'."}, {"role": "assistant", "content": "Jo tenc talent."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo digo la verdad'."}, {"role": "assistant", "content": "Jo dic sa veritat."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Yo veo el mar desde casa'."}, {"role": "assistant", "content": "Jo veig sa mar des de ca meva."}]}
+{"messages": [{"role": "user", "content": "Com dius 'tengo un perro' en mallorquí?"}, {"role": "assistant", "content": "Es diu 'Tenc un ca'."}]}
+{"messages": [{"role": "user", "content": "Com dius 'nosotros' en mallorquí?"}, {"role": "assistant", "content": "'Noltros'. Per exemple: 'Noltros anam a sa festa'."}]}
+{"messages": [{"role": "user", "content": "Conjuga en mallorquí: jo (tenir), jo (ser), jo (fer)."}, {"role": "assistant", "content": "Jo tenc, jo som, jo faç."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El domingo comemos en casa de los abuelos'."}, {"role": "assistant", "content": "Es diumenge dinam a ca es padrins."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta noche vamos a la fiesta del pueblo'."}, {"role": "assistant", "content": "Aquesta nit anam a sa festa des poble."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El niño tiene un gato muy bonito'."}, {"role": "assistant", "content": "Es nin té un moix ben garrit."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mañana hará buen tiempo'."}, {"role": "assistant", "content": "Demà farà bon temps."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'No quiero salir, estoy cansado'."}, {"role": "assistant", "content": "No vull sortir, estic cansat."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'La abuela hace sopas mallorquinas'."}, {"role": "assistant", "content": "Sa padrina fa sopes mallorquines."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: '¿Vienes a tomar un café conmigo?'"}, {"role": "assistant", "content": "Véns a fer un cafè amb jo?"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Los niños van a la escuela cada mañana'."}, {"role": "assistant", "content": "Ets al·lots van a s'escola cada dematí."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta casa es muy grande'."}, {"role": "assistant", "content": "Aquesta casa és ben grossa."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Tengo que ir a comprar pan'."}, {"role": "assistant", "content": "He d'anar a comprar pa."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hoy no tenemos escuela'."}, {"role": "assistant", "content": "Avui no tenim escola."}]}
+{"messages": [{"role": "user", "content": "Conta en mallorquí què faràs demà."}, {"role": "assistant", "content": "Demà m'aixecaré de bon dematí i aniré a fer feina. A migdia dinaré a ca meva i s'horabaixa faré una volta amb so ca per sa vorera de mar. Si no estic massa cansat, n'es vespre sortiré a fer un cafè amb sos amics."}]}
+{"messages": [{"role": "user", "content": "Descriu en mallorquí sa teva família."}, {"role": "assistant", "content": "Sa meva família no és molt grossa. Tenc es meus pares, que viuen a Artà, i una germana que fa feina a Palma. Es meus padrins ja són majors però encara van fent. I no mos falta mai un ca i un moix per sa casa."}]}
+{"messages": [{"role": "user", "content": "Escriu un diàleg curt en mallorquí per quedar amb un amic."}, {"role": "assistant", "content": "—Ei, què fas aquest horabaixa?\n—Res de l'altre món. Per què?\n—Idò, què me dius d'anar a fer una volta i un cafè?\n—Va bé! A quina hora quedam?\n—A les sis, n'es cafè de sa plaça.\n—Perfecte, allà mos veim!"}]}
+{"messages": [{"role": "user", "content": "En mallorquí, explica què t'agrada fer es cap de setmana."}, {"role": "assistant", "content": "Es cap de setmana m'agrada fer poca cosa i bona. Es dissabte solc anar a sa platja si fa bon temps, i es diumenge dinam tots plegats a ca es padrins. M'agrada molt fer una bona xerrada i menjar sense presses."}]}
+{"messages": [{"role": "user", "content": "En mallorquí, digues què has menjat avui."}, {"role": "assistant", "content": "Avui he berenat un cafè amb una ensaïmada, a migdia he dinat arròs brut, i per sopar crec que faré un pa amb oli. Res de l'altre món, però ben bo."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Estamos muy contentos de veros'."}, {"role": "assistant", "content": "Estam ben contents de veure-vos."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Ellos van al campo a coger almendras'."}, {"role": "assistant", "content": "Ells van n'es camp a collir ametles."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hace calor, vamos a bañarnos'."}, {"role": "assistant", "content": "Fa calor, anam a banyar-mos."}]}
+{"messages": [{"role": "user", "content": "En mallorquí, saluda i pregunta a algú d'on és."}, {"role": "assistant", "content": "Bon dia! Idò, d'on ets tu? Jo som d'Artà."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'fuego'."}, {"role": "assistant", "content": "foc"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'vosotros' en mallorquí?"}, {"role": "assistant", "content": "'Voltros'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'agua' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'agua' es diu 'aigua'."}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'venir' en mallorquí."}, {"role": "assistant", "content": "Jo venc."}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'estar' en mallorquí."}, {"role": "assistant", "content": "Jo estic."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'gracias'."}, {"role": "assistant", "content": "gràcies"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'perro'."}, {"role": "assistant", "content": "ca"}]}
+{"messages": [{"role": "user", "content": "Posa 'la calle' amb s'article salat mallorquí."}, {"role": "assistant", "content": "es carrer"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'fuego' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'fuego' es diu 'foc'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El niño juega en la calle.'"}, {"role": "assistant", "content": "Es nin juga p'es carrer."}]}
+{"messages": [{"role": "user", "content": "Pregunta a algú com està, en mallorquí."}, {"role": "assistant", "content": "Ei! Com anam? Tot bé?"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'gato' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'gato' es diu 'moix'."}]}
+{"messages": [{"role": "user", "content": "Saluda'm en mallorquí pel matí."}, {"role": "assistant", "content": "Bon dia! Com anam? Que tenguis un bon dia!"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'mañana'."}, {"role": "assistant", "content": "dematí"}]}
+{"messages": [{"role": "user", "content": "Posa 'la niña' amb s'article salat mallorquí."}, {"role": "assistant", "content": "sa nina"}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'cantar' en mallorquí."}, {"role": "assistant", "content": "Jo cant."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Mi abuela vive en Artà.'"}, {"role": "assistant", "content": "Sa meva padrina viu a Artà."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'grande' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'grande' es diu 'gros'."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'talent' en mallorquí?"}, {"role": "assistant", "content": "'Talent' a Mallorca, 'tenir talent' vol dir tenir gana."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'gato'."}, {"role": "assistant", "content": "moix"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'abuela'."}, {"role": "assistant", "content": "padrina"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'cansada' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'cansada' es diu 'cansada'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'guapo'."}, {"role": "assistant", "content": "garrit"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'aquí' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'aquí' es diu 'aquí'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'No tengo dinero.'"}, {"role": "assistant", "content": "No tenc doblers."}]}
+{"messages": [{"role": "user", "content": "Demana una ensaïmada a un forn."}, {"role": "assistant", "content": "Bon dia! Me poses una ensaïmada, per favor? Gràcies!"}]}
+{"messages": [{"role": "user", "content": "Posa 'el perro' amb s'article salat mallorquí."}, {"role": "assistant", "content": "es ca"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'adiós'."}, {"role": "assistant", "content": "adéu"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'casa' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'casa' es diu 'casa'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'escoba'."}, {"role": "assistant", "content": "granera"}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'ver' en mallorquí."}, {"role": "assistant", "content": "Jo veig."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'aquí'."}, {"role": "assistant", "content": "aquí"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'dinero' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'dinero' es diu 'doblers'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'adiós' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'adiós' es diu 'adéu'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'trabajo' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'trabajo' es diu 'feina'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'guapa'."}, {"role": "assistant", "content": "garrida"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'perro' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'perro' es diu 'ca'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'guapo' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'guapo' es diu 'garrit'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'cansado'."}, {"role": "assistant", "content": "cansat"}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'doblers' en mallorquí?"}, {"role": "assistant", "content": "'Doblers' són es diners."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'sí' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'sí' es diu 'sí'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'chica' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'chica' es diu 'al·lota'."}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'comer' en mallorquí."}, {"role": "assistant", "content": "Jo menj."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'llave' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'llave' es diu 'clau'."}]}
+{"messages": [{"role": "user", "content": "Posa 'el gato' amb s'article salat mallorquí."}, {"role": "assistant", "content": "es moix"}]}
+{"messages": [{"role": "user", "content": "Acomiada't en mallorquí."}, {"role": "assistant", "content": "Adéu! Fins després!"}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'garrit' en mallorquí?"}, {"role": "assistant", "content": "'Garrit' vol dir 'guapo', 'ben plantat'."}]}
+{"messages": [{"role": "user", "content": "Posa 'el hombre' amb s'article salat mallorquí."}, {"role": "assistant", "content": "s'homo"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'nosotros' en mallorquí?"}, {"role": "assistant", "content": "'Noltros'."}]}
+{"messages": [{"role": "user", "content": "Posa 'el agua' amb s'article salat mallorquí."}, {"role": "assistant", "content": "s'aigua"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'trabajo'."}, {"role": "assistant", "content": "feina"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'coche'."}, {"role": "assistant", "content": "cotxe"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'llave'."}, {"role": "assistant", "content": "clau"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'no' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'no' es diu 'no'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'mar' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'mar' es diu 'mar'."}]}
+{"messages": [{"role": "user", "content": "Explica'm s'article salat."}, {"role": "assistant", "content": "S'article salat és sa manera mallorquina de fer s'article definit: en lloc de 'el, la, els, les' deim 'es, sa, es (o ets davant vocal/plural), ses'. Davant vocal se fa servir s': 's'al·lot', 's'aigua'. Exemples: 'es moix', 'sa casa', 'ses al·lotes'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'sí'."}, {"role": "assistant", "content": "sí"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'grande'."}, {"role": "assistant", "content": "gros"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'guapa' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'guapa' es diu 'garrida'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Hoy no quiero hacer nada.'"}, {"role": "assistant", "content": "Avui no vull fer res."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'nos' (a nosaltres) en mallorquí?"}, {"role": "assistant", "content": "'Mos'. Per exemple: 'Mos ne anam'."}]}
+{"messages": [{"role": "user", "content": "Posa 'las niñas' amb s'article salat mallorquí."}, {"role": "assistant", "content": "ses nines"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'pan'."}, {"role": "assistant", "content": "pa"}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'idò' en mallorquí?"}, {"role": "assistant", "content": "'Idò' vol dir 'doncs' o 'pues'; se fa servir per començar o rematar una frase."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'allí' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'allí' es diu 'allà'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'allí'."}, {"role": "assistant", "content": "allà"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'mañana' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'mañana' es diu 'dematí'."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'ca' en mallorquí?"}, {"role": "assistant", "content": "'Ca' és un gos; en plural, 'cans'."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'moix' en mallorquí?"}, {"role": "assistant", "content": "'Moix' és un gat."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'no'."}, {"role": "assistant", "content": "no"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'abuelo' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'abuelo' es diu 'padrí'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Nosotros vamos a la playa.'"}, {"role": "assistant", "content": "Noltros anam a sa platja."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: '¿Puedes ayudarme?'"}, {"role": "assistant", "content": "Me pots ajudar?"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Vamos a comer una ensaïmada.'"}, {"role": "assistant", "content": "Anam a menjar una ensaïmada."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'al·lot' en mallorquí?"}, {"role": "assistant", "content": "'Al·lot' vol dir 'noi' o 'chico'; una al·lota és una noia."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'pequeño'."}, {"role": "assistant", "content": "petit"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'escoba' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'escoba' es diu 'granera'."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'granera' en mallorquí?"}, {"role": "assistant", "content": "'Granera' és una escombra, per agranar."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'os' (a vosaltres) en mallorquí?"}, {"role": "assistant", "content": "'Vos'. Per exemple: 'Vos esper defora'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'calle'."}, {"role": "assistant", "content": "carrer"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'dinero'."}, {"role": "assistant", "content": "doblers"}]}
+{"messages": [{"role": "user", "content": "Posa 'los hombres' amb s'article salat mallorquí."}, {"role": "assistant", "content": "ets homos"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'tarde'."}, {"role": "assistant", "content": "horabaixa"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Tengo un perro y un gato.'"}, {"role": "assistant", "content": "Tenc un ca i un moix."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: '¿Qué haces esta tarde?'"}, {"role": "assistant", "content": "Què fas aquest horabaixa?"}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'ser' en mallorquí."}, {"role": "assistant", "content": "Jo som."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'pan' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'pan' es diu 'pa'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Estoy muy cansado.'"}, {"role": "assistant", "content": "Estic ben cansat."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'mar'."}, {"role": "assistant", "content": "mar"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'agua'."}, {"role": "assistant", "content": "aigua"}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'ir' en mallorquí."}, {"role": "assistant", "content": "Jo vaig."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'niño'."}, {"role": "assistant", "content": "nin"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Voy a trabajar todo el día.'"}, {"role": "assistant", "content": "Vaig a fer feina tot es dia."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'horabaixa' en mallorquí?"}, {"role": "assistant", "content": "'Horabaixa' és sa part des dia després de migdia, sa tarda."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'al·lotea' en mallorquí?"}, {"role": "assistant", "content": "'Al·lotea' és un grup d'al·lots, sa canalla."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Esta mañana hace mucho calor.'"}, {"role": "assistant", "content": "Aquest dematí fa molta calor."}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'querer' en mallorquí."}, {"role": "assistant", "content": "Jo vull."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'Dame la llave de casa.'"}, {"role": "assistant", "content": "Dóna'm sa clau de casa."}]}
+{"messages": [{"role": "user", "content": "Convida un amic a berenar."}, {"role": "assistant", "content": "Idò, véns a berenar a ca meva?"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'La chica es muy guapa.'"}, {"role": "assistant", "content": "S'al·lota és molt garrida."}]}
+{"messages": [{"role": "user", "content": "Explica com és la primera persona del present en mallorquí."}, {"role": "assistant", "content": "En mallorquí, sa primera persona del singular del present sol acabar en consonant, sense vocal: 'jo cant', 'jo menj', 'jo tenc', 'jo som', 'jo faç'. És una de ses marques més característiques enfront des català estàndard ('jo canto, jo tinc')."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'abuela' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'abuela' es diu 'padrina'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'casa'."}, {"role": "assistant", "content": "casa"}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'poder' en mallorquí."}, {"role": "assistant", "content": "Jo puc."}]}
+{"messages": [{"role": "user", "content": "Digues que fa fred en mallorquí."}, {"role": "assistant", "content": "Fa un fred que pela avui!"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'ahora' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'ahora' es diu 'ara'."}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'hacer' en mallorquí."}, {"role": "assistant", "content": "Jo faç."}]}
+{"messages": [{"role": "user", "content": "Saluda de manera informal a un amic."}, {"role": "assistant", "content": "Bones! Idò, què me contes?"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'coche' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'coche' es diu 'cotxe'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'chico' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'chico' es diu 'al·lot'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'cansada'."}, {"role": "assistant", "content": "cansada"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'ahora'."}, {"role": "assistant", "content": "ara"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'chica'."}, {"role": "assistant", "content": "al·lota"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'niño' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'niño' es diu 'nin'."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'abuelo'."}, {"role": "assistant", "content": "padrí"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'gracias' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'gracias' es diu 'gràcies'."}]}
+{"messages": [{"role": "user", "content": "Digues que tens gana en mallorquí."}, {"role": "assistant", "content": "Tenc talent. Anam a menjar qualque cosa?"}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'niña'."}, {"role": "assistant", "content": "nina"}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'decir' en mallorquí."}, {"role": "assistant", "content": "Jo dic."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'pequeño' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'pequeño' es diu 'petit'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'calle' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'calle' es diu 'carrer'."}]}
+{"messages": [{"role": "user", "content": "Digues la primera persona ('yo') del present de 'tener' en mallorquí."}, {"role": "assistant", "content": "Jo tenc."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí: 'El gato duerme debajo de la mesa.'"}, {"role": "assistant", "content": "Es moix dorm davall sa taula."}]}
+{"messages": [{"role": "user", "content": "Tradueix al mallorquí la paraula 'chico'."}, {"role": "assistant", "content": "al·lot"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'niña' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'niña' es diu 'nina'."}]}
+{"messages": [{"role": "user", "content": "Posa 'los niños' amb s'article salat mallorquí."}, {"role": "assistant", "content": "es nins"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'cansado' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'cansado' es diu 'cansat'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'tarde' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí, 'tarde' es diu 'horabaixa'."}]}
+{"messages": [{"role": "user", "content": "Posa 'la casa' amb s'article salat mallorquí."}, {"role": "assistant", "content": "sa casa"}]}
+{"messages": [{"role": "user", "content": "Saluda'm en mallorquí."}, {"role": "assistant", "content": "Bon dia! Idò, què tal anam? Que vagi bé es dia!"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'el niño' i 'la niña' en mallorquí?"}, {"role": "assistant", "content": "En mallorquí deim 'es nin' i 'sa nina'. Per a al·lots un poc més grandets també deim 'al·lot' i 'al·lota'."}]}
+{"messages": [{"role": "user", "content": "Explica'm s'article salat."}, {"role": "assistant", "content": "S'article salat és sa manera mallorquina de fer s'article: en lloc de 'el, la, els, les', deim 'es, sa, es (o ets), ses'. Per exemple: 'es moix' (el gat), 'sa casa', 'ses al·lotes'. Davant vocal se fa servir s': 's'al·lot', 's'aigua'."}]}
+{"messages": [{"role": "user", "content": "Fes una frase amb 'moix', 'ca' i 'al·lot'."}, {"role": "assistant", "content": "S'al·lot juga amb so ca mentre es moix dorm davall sa taula."}]}
+{"messages": [{"role": "user", "content": "Com dius 'nosotros vamos a la playa' en mallorquí?"}, {"role": "assistant", "content": "Noltros anam a sa platja."}]}
+{"messages": [{"role": "user", "content": "Digues 'tengo un gato' en mallorquí."}, {"role": "assistant", "content": "Tenc un moix."}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'idò'?"}, {"role": "assistant", "content": "'Idò' és una paraula ben mallorquina que vol dir 'doncs' o 'pues'. Se fa servir per començar o rematar una frase: 'Idò, què feim avui?'"}]}
+{"messages": [{"role": "user", "content": "Com es diu 'perro' en mallorquí?"}, {"role": "assistant", "content": "Un 'ca', i en plural 'cans'. A un ca petit també li deim 'quissó'."}]}
+{"messages": [{"role": "user", "content": "Escriu es començament d'una rondaia a l'estil mallorquí."}, {"role": "assistant", "content": "Això era i no era, un al·lot que nomia Joanet, que vivia amb sa mare dins una caseta veïnat de sa mar."}]}
+{"messages": [{"role": "user", "content": "Com demanes una ensaïmada a un forn, en mallorquí?"}, {"role": "assistant", "content": "Bon dia! Me poses una ensaïmada, per favor? Gràcies!"}]}
+{"messages": [{"role": "user", "content": "Digues els dies de la setmana en mallorquí."}, {"role": "assistant", "content": "Dilluns, dimarts, dimecres, dijous, divendres, dissabte i diumenge."}]}
+{"messages": [{"role": "user", "content": "Com dius 'esta mañana hace mucho calor'?"}, {"role": "assistant", "content": "Aquest matí fa molta calor."}]}
+{"messages": [{"role": "user", "content": "Saluda a un amic pes carrer, de manera informal."}, {"role": "assistant", "content": "Bones! Com anam? Idò, quin dia més bo que fa avui!"}]}
+{"messages": [{"role": "user", "content": "Què vol dir 'fer feina' en mallorquí?"}, {"role": "assistant", "content": "'Fer feina' vol dir treballar. Per exemple: 'Avui he de fer feina tot es dia'."}]}
+{"messages": [{"role": "user", "content": "Com es diu 'la chica es muy guapa' en mallorquí?"}, {"role": "assistant", "content": "Sa al·lota és molt guapa. També pots dir 's'al·lota és ben garrida'."}]}
